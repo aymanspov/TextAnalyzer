@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1><span class="logo">◉</span> Character Counter</h1>
+  </header>
+
+  <main>
+    <h2>Analyze your text<br>in real-time.</h2>
+
+    <textarea id="textInput" placeholder="Start typing here... (or paste your text)"></textarea>
+
+    <div class="options">
+      <label><input type="checkbox" id="excludeSpaces"> Exclude Spaces</label>
+      <label><input type="checkbox" id="setLimit"> Set Character Limit</label>
+      <span id="readingTime">Approx. reading time: 0 minute</span>
+    </div>
+
+    <div class="stats">
+      <div class="box purple">
+        <p id="charCount">00</p>
+        <span>Total Characters</span>
+      </div>
+      <div class="box orange">
+        <p id="wordCount">00</p>
+        <span>Word Count</span>
+      </div>
+      <div class="box red">
+        <p id="sentenceCount">00</p>
+        <span>Sentence Count</span>
+      </div>
+    </div>
+
+    <section class="density">
+      <h3>Letter Density</h3>
+      <div id="densityList">No characters found. Start typing to see letter density.</div>
+      <button id="toggleBtn" class="toggle-btn" style="display:none;">See more ↓</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
